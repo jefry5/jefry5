@@ -7,19 +7,25 @@
 </div>
 
 <!--Header Name-->
-# About Me  
-- 🎓 I'm a student at the [Faculty of Systems and Computer Engineering](https://sistemas.unmsm.edu.pe/site/index.php) of the [National University of San Marcos](https://www.unmsm.edu.pe/).
-- 💻 Currently pursuing a degree in Systems Engineering.
+# About Me
+- 🎓 Systems Engineering graduate from the [Faculty of Systems and Computer Engineering](https://sistemas.unmsm.edu.pe/site/index.php) at the [National University of San Marcos](https://www.unmsm.edu.pe/).
+- 💻 Focused on **Software Development** and **Data**, capable of working across either field independently or connecting both end-to-end.
+- ⚙️ Interested in **Cloud technologies** and **CI/CD pipelines** to automate, test, and reliably deliver software and data-driven solutions across the lifecycle.
+- 🤖 Applying the **Machine Learning workflow** in projects (data preparation, training, evaluation) and exploring **GenAI tools** (prompting/embeddings) to build smarter features.
+- 🎯 Drawn to **Agile methodologies (Scrum & Kanban)**, with a long-term goal of growing into a **Product Owner (PO)** role.
 - 🌱 Passionate about continuous learning — I believe every day is an opportunity to grow.
-- 🚀 Open to opportunities that allow me to deepen my knowledge in Software Development and Continuous Integration throughout the Software Lifecycle.
-- ☁️ Enthusiast of Software Development, DevOps, and Cloud Technologies.
-- 🤖 Learning and applying the **Machine Learning workflow** in academic projects (data preparation, training, evaluation) and exploring **GenAI tools** (prompting/embeddings) for smarter features.
 
 <!--Languages and Tools Section-->  
 <!--Header Name-->
 # Lᴀɴɢᴜᴀɢᴇs ᴀɴᴅ Tᴏᴏʟs
 <p align="center">
-  <img width="500px" src="https://skillicons.dev/icons?i=py,java,js,html,css,react,angular,nodejs,express,postgres,git,vscode,docker,postman,aws,linux,jupyter,trello,sql&perline=10" />
+  <img width="500px" src="https://skillicons.dev/icons?i=py,js,java,html,css,react,angular,nodejs,express,postgres,jupyter,aws,docker,linux,git,githubactions,vscode,postman&perline=9" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
 </p>
 <br />
 
@@ -31,10 +37,6 @@
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=Jefry5&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Jefry5&layout=compact&langs_count=8&theme=algolia"/>
   </a>
-  <!--- trophy -->
-  <a href="https://github.com/ryo-ma/github-profile-trophy" title="Go to Source">
-    <img align="center" width=84% src="https://github-profile-trophy.vercel.app/?username=jefry5&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" alt="TROPHY" />
-  </a>
 </div>
 
 <!--Contact Section--> 
@@ -44,8 +46,8 @@
    <a href="www.linkedin.com/in/jefferson-alexander-marquez-rosasco-036661227" target="_blank">
     <img src=https://img.shields.io/badge/linkedin-%231E77B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white alt=linkedin style="margin-bottom: 5px;" />
   </a>  
-  <a href="mailto:jefferson.marquez@unmsm.edu.pe" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt=kirannaragund197@gmail.com mail style="margin-bottom: 5px;" />
+  <a href="mailto:jefrymarquez614@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt=jefrymarquez614@gmail.com mail style="margin-bottom: 5px;" />
   </a>
 </div>
 
