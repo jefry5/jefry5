@@ -19,10 +19,11 @@
 <!--Header Name-->
 # Lᴀɴɢᴜᴀɢᴇs ᴀɴᴅ Tᴏᴏʟs
 <p align="center">
-  <img width="500px" src="https://skillicons.dev/icons?i=py,js,java,html,css,react,angular,nodejs,express,postgres,jupyter,aws,docker,linux,git,githubactions,vscode,postman&perline=9" />
+  <img width="500px" src="https://skillicons.dev/icons?i=py,js,java,html,css,react,angular,nodejs,express,postgres,aws,docker,linux,git,githubactions,vscode,postman&perline=9" />
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude" />
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
   <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Jira" />
